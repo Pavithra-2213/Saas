@@ -1,0 +1,142 @@
+/* Body */
+body {
+    background: linear-gradient(135deg, #0F2027, #203A43, #2C5364);
+    color: #E0E0E0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* logo left, nav right */
+    align-items: center;
+    padding: 20px 80px;
+    background: rgba(30,42,56,0.85);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+}
+
+.logo {
+    color: #00FFDD;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;            /* arrange links horizontally */
+    align-items: center;      /* vertically center links */
+    gap: 25px;                /* spacing between links */
+}
+  
+nav a {
+    color: #E0E0E0;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+nav .btn {
+    background: #FF6B6B;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 150px 40px;
+}
+
+.hero-text h1 {
+    color: #00FFDD;
+    font-size: 50px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #E0E0E0;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons button {
+    padding: 14px 28px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 0 10px;
+}
+
+.primary-btn {
+    background: #FF6B6B;
+    color: #FFFFFF;
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 2px solid #00FFDD;
+    color: #00FFDD;
+}
+
+/* Features Section */
+.features {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.features h2 {
+    color: #00FFDD;
+    margin-bottom: 50px;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.card {
+    background: #1E2A38;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+    color: #E0E0E0;
+}
+
+/* CTA Section */
+.cta {
+    background: linear-gradient(135deg, #FF6B6B, #FF8787);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.cta button {
+    background: #00FFDD;
+    color: #111B23;
+}
+
+/* Footer */
+footer {
+    background: #111B23;
+    color: #E0E0E0;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .feature-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
